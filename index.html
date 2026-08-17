@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad · Kairo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground:#f7f3ee; --card:#fffdfa; --ink:#24224a; --body:#4a4866;
+    --muted:#6d6b8a; --soft:#8b8578; --hairline:#e6ded3;
+    --accent:#8b7cd8; --accent-down:#7a6bc9; --accent-tint:#ece7fa;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--ground); color:var(--body);
+    font:400 16px/1.68 Inter, -apple-system, system-ui, sans-serif;
+    -webkit-font-smoothing:antialiased; text-wrap:pretty;
+  }
+  .wrap { max-width:660px; margin:0 auto; padding:64px 24px 96px; }
+  header { display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:56px; }
+  .brand { font:400 26px/1 Jost, sans-serif; color:var(--ink); letter-spacing:.01em; }
+  .toggle { display:flex; gap:2px; background:var(--card); border:1px solid var(--hairline); border-radius:14px; padding:3px; }
+  .toggle button {
+    font:500 12.5px/1 Jost, sans-serif; letter-spacing:.04em; color:var(--muted);
+    background:none; border:0; border-radius:11px; padding:9px 16px; cursor:pointer;
+    min-height:34px; transition:background .16s, color .16s;
+  }
+  .toggle button:hover { color:var(--accent-down); }
+  .toggle button[aria-pressed="true"] { background:var(--accent-tint); color:var(--accent-down); }
+  .toggle button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  h1 { font:300 34px/1.22 Jost, sans-serif; color:var(--ink); margin:0 0 10px; letter-spacing:-.005em; }
+  .stamp { font:400 11px/1 Jost, sans-serif; text-transform:uppercase; letter-spacing:.16em; color:var(--soft); margin:0 0 44px; }
+  h2 { font:400 20px/1.35 Jost, sans-serif; color:var(--ink); margin:48px 0 12px; }
+  h2:first-of-type { margin-top:0; }
+  p { margin:0 0 16px; }
+  ul { margin:0 0 16px; padding:0; list-style:none; display:flex; flex-direction:column; gap:9px; }
+  li { padding-left:20px; position:relative; }
+  li::before { content:""; position:absolute; left:2px; top:.72em; width:6px; height:1px; background:var(--accent); }
+  .lede {
+    background:var(--card); border-radius:22px; padding:26px 26px 12px;
+    box-shadow:0 1px 2px rgba(36,34,74,.05), 0 8px 24px rgba(36,34,74,.06);
+    margin-bottom:8px;
+  }
+  .lede h2 { margin-top:0; }
+  a { color:var(--accent-down); text-decoration-thickness:1px; text-underline-offset:3px; }
+  a:hover { color:var(--accent); }
+  a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:3px; }
+  footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--hairline); font-size:13.5px; color:var(--soft); }
+  [hidden] { display:none !important; }
+  @media (max-width:520px) {
+    .wrap { padding:40px 20px 72px; }
+    h1 { font-size:29px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">Kairo</div>
+    <div class="toggle" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">Español</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <main id="es">
+    <h1>Política de Privacidad</h1>
+    <p class="stamp">Última actualización · 8 de agosto de 2026</p>
+
+    <div class="lede">
+      <h2>Lo corto</h2>
+      <p>Kairo no recoge, no transmite y no vende ninguna información sobre ti. No hay cuentas, no hay registro, no hay servidores nuestros. Todo lo que haces en la app se queda en tu teléfono.</p>
+    </div>
+
+    <h2>Qué guarda la app, y dónde</h2>
+    <p>Kairo guarda lo siguiente en el almacenamiento local de tu dispositivo, usando el sistema estándar de iOS:</p>
+    <ul>
+      <li>Los versículos que marcas como guardados</li>
+      <li>Las notas que escribes</li>
+      <li>Cómo te sientes cuando lo marcas en la pestaña Siento</li>
+      <li>Los días que has abierto la app</li>
+      <li>Tus preferencias: hora del recordatorio, modo claro u oscuro, idioma</li>
+      <li>Los capítulos bíblicos que has consultado, para que funcionen sin conexión</li>
+    </ul>
+    <p>Nada de esto sale de tu teléfono. Nosotros no podemos verlo. Si borras la app, se borra todo con ella.</p>
+
+    <h2>Qué no hacemos</h2>
+    <ul>
+      <li>No pedimos correo, nombre, teléfono ni ningún dato personal</li>
+      <li>No usamos herramientas de analítica ni de seguimiento</li>
+      <li>No usamos publicidad</li>
+      <li>No compartimos ni vendemos información a terceros</li>
+      <li>No creamos perfiles de usuarios</li>
+    </ul>
+
+    <h2>Conexiones a internet</h2>
+    <p>Kairo funciona sin conexión salvo en un caso: cuando tocas «Leer el capítulo completo», la app pide ese capítulo a getBible (api.getbible.net), un servicio público y gratuito de textos bíblicos de dominio público. Esa petición contiene únicamente el número del libro y del capítulo. No enviamos nada sobre ti. El capítulo se guarda en tu teléfono para que la próxima vez funcione sin internet.</p>
+
+    <h2>Notificaciones</h2>
+    <p>Si activas el recordatorio diario, iOS te pedirá permiso. Las notificaciones se programan localmente en tu dispositivo. No pasan por ningún servidor nuestro y no tenemos forma de saber si las recibes o las abres.</p>
+
+    <h2>Aportes voluntarios</h2>
+    <p>Si decides apoyar a Kairo con un aporte, la compra la procesa Apple a través de su sistema de compras dentro de la app. Nosotros no recibimos ni vemos tus datos de pago. Apple maneja esa transacción bajo su propia política de privacidad.</p>
+
+    <h2>Menores de edad</h2>
+    <p>Kairo no está dirigida a menores de 13 años y no recoge información de nadie, incluidos menores.</p>
+
+    <h2>Cambios a esta política</h2>
+    <p>Si esta política cambia, actualizaremos la fecha de arriba. Como no tenemos forma de contactarte, te recomendamos revisarla cuando actualices la app.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tienes preguntas sobre esta política, escribe a: <a href="mailto:TU-CORREO@EJEMPLO.COM">TU CORREO AQUÍ</a></p>
+  </main>
+
+  <main id="en" hidden>
+    <h1>Privacy Policy</h1>
+    <p class="stamp">Last updated · August 8, 2026</p>
+
+    <div class="lede">
+      <h2>The short version</h2>
+      <p>Kairo does not collect, transmit, or sell any information about you. There are no accounts, no sign-up, and no servers of ours. Everything you do in the app stays on your phone.</p>
+    </div>
+
+    <h2>What the app stores, and where</h2>
+    <p>Kairo stores the following in your device's local storage, using standard iOS storage:</p>
+    <ul>
+      <li>Verses you bookmark</li>
+      <li>Notes you write</li>
+      <li>How you feel when you check in on the Feel tab</li>
+      <li>Days you have opened the app</li>
+      <li>Your preferences: reminder time, light or dark mode, language</li>
+    </ul>
+    <p>None of this leaves your phone. We cannot see it. If you delete the app, all of it goes with it.</p>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not ask for email, name, phone number, or any personal data</li>
+      <li>We use no analytics or tracking tools</li>
+      <li>We show no advertising</li>
+      <li>We do not share or sell information to third parties</li>
+      <li>We do not build user profiles</li>
+    </ul>
+
+    <h2>Internet connections</h2>
+    <p>Kairo works offline except in one case: when you tap "Read the full chapter," the app requests that chapter from getBible (api.getbible.net), a free public service for public-domain Bible texts. That request contains only the book and chapter number. We send nothing about you. The chapter is saved on your phone so it works offline next time.</p>
+
+    <h2>Notifications</h2>
+    <p>If you turn on the daily reminder, iOS will ask your permission. Notifications are scheduled locally on your device. They do not pass through any server of ours and we have no way to know whether you receive or open them.</p>
+
+    <h2>Voluntary support</h2>
+    <p>If you choose to support Kairo with a contribution, Apple processes the purchase through its in-app purchase system. We neither receive nor see your payment details. Apple handles that transaction under its own privacy policy.</p>
+
+    <h2>Children</h2>
+    <p>Kairo is not directed at children under 13 and collects no information from anyone, including children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we will update the date above. Since we have no way to contact you, we recommend reviewing it when you update the app.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:TU-CORREO@EJEMPLO.COM">YOUR EMAIL HERE</a></p>
+  </main>
+
+  <footer>Kairo · <span id="foot">Aplicación para iPhone</span></footer>
+
+</div>
+
+<script>
+  const btns = document.querySelectorAll('.toggle button');
+  const foot = document.getElementById('foot');
+  function setLang(lang) {
+    document.getElementById('es').hidden = lang !== 'es';
+    document.getElementById('en').hidden = lang !== 'en';
+    document.documentElement.lang = lang;
+    foot.textContent = lang === 'es' ? 'Aplicación para iPhone' : 'iPhone app';
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  if ((navigator.language || '').slice(0, 2) === 'en') setLang('en');
+</script>
+</body>
+</html>
